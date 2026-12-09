@@ -24,4 +24,3 @@ Python (NumPy/SciPy) toolkit for NMF-based clustering and statistical analysis o
 - The original algorithms and MATLAB implementations come from the Systems Biology lab.
 - `nwpv.py` is a Python translation of `nwpv2.m` by Daehee Hwang. That file is Copyright (C) 2005 by the Institute for Systems Biology, Seattle, Washington, USA, and is distributed under the [GNU Lesser General Public License](http://www.gnu.org/copyleft/lesser.html).
 - `quantilenorm.py` follows the behaviour of MATLAB's `quantilenorm` (Bioinformatics Toolbox, Copyright 2004–2008 The MathWorks, Inc.).
-- The original MATLAB-to-Python conversion was done by Kyerim Che (2021-09-09).
